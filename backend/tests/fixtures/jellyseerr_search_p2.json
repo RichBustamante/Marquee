@@ -1,0 +1,4 @@
+{"page": 2, "totalPages": 2, "totalResults": 23, "results": [
+  {"id": 1000, "mediaType": "movie", "title": "Dune: Part Two", "releaseDate": "2024-02-27", "overview": "Paul unites with the Fremen.", "posterPath": "/p2.jpg"},
+  {"id": 2000, "mediaType": "tv", "name": "Dune: Prophecy", "firstAirDate": "2024-11-17", "posterPath": null}
+]}

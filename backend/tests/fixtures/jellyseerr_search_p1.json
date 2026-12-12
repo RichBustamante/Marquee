@@ -1,0 +1,7 @@
+{"page": 1, "totalPages": 2, "totalResults": 23, "results": [
+  {"id": 438631, "mediaType": "movie", "title": "Dune", "releaseDate": "2021-09-15", "overview": "Paul Atreides travels to Arrakis.", "posterPath": "/d5NXSklXo0qyIYkgV94XAgMIckC.jpg", "mediaInfo": {"status": 5}},
+  {"id": 31546, "mediaType": "person", "name": "Frank Herbert", "profilePath": "/x.jpg"},
+  {"id": 1399, "mediaType": "tv", "name": "Game of Thrones", "firstAirDate": "2011-04-17", "overview": "Seven noble families fight for control.", "posterPath": "/1XS1oqL89opfnbLl8WnZY1O1uJx.jpg"},
+  {"id": 841, "mediaType": "movie", "title": "Dune", "releaseDate": "", "overview": "", "posterPath": null},
+  {"mediaType": "movie", "title": "Missing id is skipped"}
+]}

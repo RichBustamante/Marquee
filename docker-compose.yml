@@ -1,0 +1,23 @@
+services:
+  marquee:
+    build: .
+    image: marquee:latest
+    container_name: marquee
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - marquee-data:/data
+    networks:
+      - marquee
+
+networks:
+  marquee:
+    name: marquee
+    driver: bridge
+
+volumes:
+  marquee-data:

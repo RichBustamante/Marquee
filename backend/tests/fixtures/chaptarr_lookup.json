@@ -1,0 +1,7 @@
+[
+  {"title": "Dune", "foreignBookId": "hc:312460", "mediaType": "audiobook", "releaseDate": "1965-08-01T00:00:00Z", "overview": "Set on the desert planet Arrakis.", "author": {"authorName": "Frank Herbert", "foreignAuthorId": "hc:1"}, "remoteCover": "https://assets.hardcover.app/dune.jpg", "images": [{"coverType": "cover", "url": "/MediaCover/Books/1/cover.jpg", "remoteUrl": "https://assets.hardcover.app/dune-alt.jpg"}]},
+  {"title": "Dune", "foreignBookId": "hc:312460", "mediaType": "ebook", "author": {"authorName": "Frank Herbert"}},
+  {"title": "Dune Messiah", "foreignBookId": "hc:312461", "releaseDate": "1969", "author": {"authorName": "Frank Herbert"}, "images": [{"coverType": "poster", "url": "/MediaCover/x.jpg"}, {"coverType": "cover", "url": "/MediaCover/Books/2/cover.jpg", "remoteUrl": "https://assets.hardcover.app/messiah.jpg"}]},
+  {"title": "Children of Dune", "foreignBookId": "hc:312462", "author": null, "images": [{"coverType": "cover", "url": "/MediaCover/Books/3/cover.jpg"}]},
+  {"title": "No id is skipped"}
+]
